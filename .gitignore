@@ -1,0 +1,69 @@
+# CAD Files (large files - consider using Git LFS or excluding)
+*.f3d
+*.sldprt
+*.sldasm
+*.slddrw
+*.FCStd
+*.FCStd1
+
+# CAM Files (potentially large)
+*.cam
+*.posts
+*.cps
+
+# G-Code Files (keep smaller test files, exclude large production files)
+# Uncomment next line if G-code files get too large
+# *.nc
+
+# Simulation Files
+*.sim
+*.simulation
+
+# Temporary and Cache Files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Fusion 360 Backup Files
+*.f3d.bak*
+
+# Documentation Build Files
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Python (for API experiments)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node.js (if using any web tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
