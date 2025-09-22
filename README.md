@@ -111,9 +111,9 @@ cad-cam-learning-project/
 
 ## Progress Tracking
 
-### Current Status: **Not Started**
-- [ ] **Week 1:** CAD Fundamentals (0/4 days complete)
-- [ ] **Week 2:** CAM Workflow (0/4 days complete)  
+### Current Status: **Week 1 - In Progress**
+- [ ] **Week 1:** CAD Fundamentals (0/4 days complete) - *Setup phase completed*
+- [ ] **Week 2:** CAM Workflow (0/4 days complete)
 - [ ] **Week 3:** Advanced CAM & G-Code (0/4 days complete)
 - [ ] **Week 4:** Data Flows & Integration (0/4 days complete)
 
@@ -174,8 +174,8 @@ cad-cam-learning-project/
 - 4-8 hours per week available for learning
 
 ### Week 1 Startup Checklist
-- [ ] Clone this repository
-- [ ] Set up Fusion 360 learning environment
+- [x] Clone this repository
+- [x] Set up Fusion 360 learning environment
 - [ ] Create project board and issues for week 1
 - [ ] Begin CAD fundamentals tutorials
 - [ ] Start hydraulic cylinder end cap design
@@ -232,9 +232,9 @@ By completion of this 4-week program, I will demonstrate:
 
 ---
 
-**Last Updated:** [Date of last README update]  
-**Project Status:** Preparation Phase  
-**Next Milestone:** Begin Week 1 - CAD Fundamentals
+**Last Updated:** 2025-09-22
+**Project Status:** Week 1 - In Progress
+**Next Milestone:** Complete CAD Fundamentals Tutorials and Begin Test Part Design
 
 *This project is part of a larger software development initiative. See [planning conversation](https://claude.ai/chat/fac5427c-45c5-4456-a206-35f730a63a55) for full context and decision rationale.*
 
